@@ -42,6 +42,7 @@ An ever-growing/changing collection of tools, resources, tutorials, guidelines a
 #### Colors
 * [0 to 255](http://0to255.com/)
 * [Adobe Kuler](https://kuler.adobe.com/create/color-wheel/)
+* [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/)
 * [Color Brewer (for maps)](http://colorbrewer2.org/)
 * [Color Lovers](http://www.colourlovers.com/)
 * [Color Scheme Designer](http://colorschemedesigner.com/)
